@@ -1,0 +1,10 @@
+# Local plugin state (per-vault toggle state)
+data.json
+
+# Dependencies / build artifacts
+node_modules/
+*.js.map
+
+# OS
+.DS_Store
+Thumbs.db

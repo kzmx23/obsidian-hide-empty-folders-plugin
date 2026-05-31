@@ -1,0 +1,10 @@
+{
+  "id": "hide-empty-folders",
+  "name": "Hide Empty Folders",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Скрывает из проводника пустые папки — те, в которых нет файлов ни на одном уровне вложенности. Кнопка на боковой панели переключает показ. / Hides empty folders (no files anywhere in their subtree) from the file explorer. A ribbon button toggles them on and off.",
+  "author": "kzmx23",
+  "authorUrl": "https://github.com/kzmx23",
+  "isDesktopOnly": false
+}
